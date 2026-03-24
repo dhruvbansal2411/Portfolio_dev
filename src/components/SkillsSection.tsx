@@ -1,4 +1,5 @@
 import { Code2, Server, Zap, Wrench, Database, Brain } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 const skillCategories = [
   {
@@ -76,15 +77,12 @@ const SkillsSection = () => {
     <section id="skills" className="section-padding">
       <div className="container-custom">
         {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16 reveal">
-          <p className="text-primary font-medium tracking-wide uppercase text-sm mb-2">Skills</p>
-          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
-            Technical <span className="text-gradient">Arsenal</span>
-          </h2>
-          <p className="mt-4 text-muted-foreground">
-            Technologies and tools I use to bring ideas to life.
-          </p>
-        </div>
+        <SectionHeader
+          label="Skills"
+          title="Technical"
+          highlight="Arsenal"
+          description="Technologies and tools I use to bring ideas to life."
+        />
 
         {/* Skills Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

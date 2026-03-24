@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Building2, ExternalLink, Github, GraduationCap, Layers, MessageSquare, BookOpen, ShoppingCart, UtensilsCrossed, Filter } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import CaseStudyModal, { CaseStudy } from './CaseStudyModal';
+import SectionHeader from './SectionHeader';
 
 const projects: (CaseStudy & { featured: boolean; metrics: string[]; features: string[]; category: string })[] = [
   {
@@ -234,15 +235,12 @@ const ProjectsSection = () => {
     <section id="projects" className="section-padding bg-card/30">
       <div className="container-custom">
         {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-10 reveal">
-          <p className="text-primary font-medium tracking-wide uppercase text-sm mb-2">Projects</p>
-          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
-            Featured <span className="text-gradient">Work</span>
-          </h2>
-          <p className="mt-4 text-muted-foreground">
-            A selection of projects that showcase my technical skills and problem-solving abilities.
-          </p>
-        </div>
+        <SectionHeader
+          label="Projects"
+          title="Featured"
+          highlight="Work"
+          description="A selection of projects that showcase my technical skills and problem-solving abilities."
+        />
 
         {/* Filter Buttons */}
         <div className="flex flex-wrap justify-center gap-3 mb-12 reveal">

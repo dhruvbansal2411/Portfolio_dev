@@ -1,5 +1,6 @@
-import { BookOpen, Award, Users, TrendingUp } from 'lucide-react';
+import { BookOpen, Award, TrendingUp } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import SectionHeader from './SectionHeader';
 
 const publications = [
   {
@@ -27,23 +28,20 @@ const PublicationsSection = () => {
     <section id="publications" className="section-padding">
       <div className="container-custom">
         {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-primary font-medium tracking-wide uppercase text-sm mb-2">Publications</p>
-          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
-            Research <span className="text-gradient">Work</span>
-          </h2>
-          <p className="mt-4 text-muted-foreground">
-            Academic publications and research contributions in AI and system design.
-          </p>
-        </div>
+        <SectionHeader
+          label="Publications"
+          title="Research"
+          highlight="Work"
+          description="Academic publications and research contributions in AI and system design."
+        />
 
         {/* Publications Grid */}
         <div className="space-y-8 max-w-3xl mx-auto">
           {publications.map((pub, index) => (
             <div
               key={pub.title}
-              className="group relative overflow-hidden rounded-2xl bg-card border border-border hover-lift animate-fade-up"
-              style={{ animationDelay: `${index * 0.1}s` }}
+              className="group relative overflow-hidden rounded-2xl bg-card border border-border card-glow reveal"
+              style={{ transitionDelay: `${index * 80}ms` }}
             >
               {/* Published Badge */}
               <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-primary/20 text-primary text-xs font-medium z-10 flex items-center gap-1">

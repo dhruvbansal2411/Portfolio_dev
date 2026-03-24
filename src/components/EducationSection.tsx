@@ -1,4 +1,5 @@
 import { Award, GraduationCap } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 const educationData = [
   {
@@ -44,16 +45,11 @@ const EducationSection = () => {
     <section id="education" className="section-padding bg-card/30">
       <div className="container-custom">
         {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-primary font-medium tracking-wide uppercase text-sm mb-2">Education</p>
-          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
-            Academic <span className="text-gradient">Background</span>
-          </h2>
-        </div>
+        <SectionHeader label="Education" title="Academic" highlight="Background" />
 
         <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
           {/* Education */}
-          <div className="p-8 rounded-2xl bg-card border border-border hover-lift">
+          <div className="p-8 rounded-2xl bg-card border border-border card-glow reveal-left">
             <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6">
               <GraduationCap className="w-7 h-7 text-primary" />
             </div>
@@ -80,7 +76,7 @@ const EducationSection = () => {
           </div>
 
           {/* Certifications */}
-          <div className="p-8 rounded-2xl bg-card border border-border">
+          <div className="p-8 rounded-2xl bg-card border border-border card-glow reveal-right">
             <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6">
               <Award className="w-7 h-7 text-primary" />
             </div>

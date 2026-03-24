@@ -1,4 +1,5 @@
 import { Briefcase, Calendar } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 const experiences = [
   {
@@ -36,12 +37,7 @@ const ExperienceSection = () => {
     <section id="experience" className="section-padding">
       <div className="container-custom">
         {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16 reveal">
-          <p className="text-primary font-medium tracking-wide uppercase text-sm mb-2">Experience</p>
-          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
-            Professional <span className="text-gradient">Journey</span>
-          </h2>
-        </div>
+        <SectionHeader label="Experience" title="Professional" highlight="Journey" />
 
         {/* Timeline */}
         <div className="relative max-w-3xl mx-auto">
@@ -68,7 +64,7 @@ const ExperienceSection = () => {
                   index % 2 === 0 ? 'md:pr-12' : 'md:pl-12'
                 }`}
               >
-                <div className="group p-6 rounded-xl bg-card border border-border hover-lift animate-fade-up">
+                <div className="group p-6 rounded-xl bg-card border border-border card-glow reveal">
                   {/* Header */}
                   <div className="flex items-start justify-between gap-4 mb-4">
                     <div className="flex items-center gap-3">
@@ -100,7 +96,7 @@ const ExperienceSection = () => {
                   {/* Tech */}
                   <div className="flex flex-wrap gap-2 mb-4">
                     {exp.tech?.map((item) => (
-                      <span key={item} className="text-xs px-2 py-1 rounded-lg bg-secondary/20 text-secondary">
+                      <span key={item} className="skill-chip text-xs">
                         {item}
                       </span>
                     ))}

@@ -1,4 +1,5 @@
 import { Brain, Zap, Users, Trophy } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 const whyHireMe = [
   {
@@ -36,23 +37,20 @@ const WhyHireMe = () => {
     <section id="why-hire" className="section-padding bg-gradient-to-br from-background via-primary/5 to-background">
       <div className="container-custom">
         {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-primary font-medium tracking-wide uppercase text-sm mb-2">Why Hire Me</p>
-          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
-            What I Bring <span className="text-gradient">to the Table</span>
-          </h2>
-          <p className="mt-4 text-muted-foreground">
-            Proven expertise in building scalable systems, solving complex problems, and leading teams.
-          </p>
-        </div>
+        <SectionHeader
+          label="Why Hire Me"
+          title="What I Bring"
+          highlight="to the Table"
+          description="Proven expertise in building scalable systems, solving complex problems, and leading teams."
+        />
 
         {/* Why Hire Cards Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {whyHireMe.map((item, index) => (
             <div
               key={item.title}
-              className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-primary/50 hover:shadow-2xl transition-all duration-300 p-6 animate-fade-up"
-              style={{ animationDelay: `${index * 0.1}s` }}
+              className="group relative overflow-hidden rounded-2xl bg-card border border-border card-glow p-6 reveal"
+              style={{ transitionDelay: `${index * 80}ms` }}
             >
               {/* Background Gradient Glow */}
               <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />

@@ -1,4 +1,5 @@
 import { Code2, Cpu, Globe, Zap } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 const highlights = [
   {
@@ -31,12 +32,12 @@ const AboutSection = () => {
           {/* Left - Content */}
           <div className="space-y-6 reveal-left">
             <div className="space-y-2">
-              <p className="text-primary font-medium tracking-wide uppercase text-sm">About Me</p>
-              <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
-                Passionate Developer
-                <br />
-                <span className="text-gradient">Building for Impact</span>
-              </h2>
+              <SectionHeader
+                label="About Me"
+                title="Passionate Developer"
+                highlight="Building for Impact"
+                className="text-left mx-0 mb-6"
+              />
             </div>
 
             <div className="space-y-4 text-muted-foreground leading-relaxed">
