@@ -1,4 +1,4 @@
-import { ArrowDown, Download, ExternalLink } from 'lucide-react';
+import { Download, ExternalLink } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useEffect, useState } from 'react';
 
@@ -82,10 +82,22 @@ const HeroSection = () => {
               <p className="font-display text-xl sm:text-2xl lg:text-3xl text-muted-foreground font-medium animate-fade-in" style={{ animationDelay: '0.4s' }}>
                 Final-Year CS Student | Frontend & Full-Stack Developer
               </p>
+              <p className="text-base sm:text-lg text-foreground/90 font-medium mt-2 animate-fade-in" style={{ animationDelay: '0.55s' }}>
+                Built AI-powered systems & real-time apps with 100+ users and 87% accuracy
+              </p>
+            </div>
+
+            {/* Badge Strip */}
+            <div className="flex flex-wrap gap-2 sm:gap-3 items-center mb-4">
+              {['AI', 'MERN', 'Real-Time Systems'].map((tag) => (
+                <span key={tag} className="px-3 py-1.5 rounded-full bg-primary/10 text-primary text-xs sm:text-sm font-medium border border-primary/20">
+                  {tag}
+                </span>
+              ))}
             </div>
 
             {/* Highlights */}
-            <div className="flex flex-wrap gap-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {[
                 { number: '250+', text: 'DSA Problems', delay: '0.6s' },
                 { number: 'Real-time', text: 'Web Apps', delay: '0.8s' },
@@ -122,7 +134,7 @@ const HeroSection = () => {
                 style={{ animationDelay: '1.4s' }}
               >
                 <a 
-                  href="https://drive.google.com/file/d/17zihfFx10uCyfieMudgCK4qbADS3jyF-/view?usp=sharing" 
+                  href="https://drive.google.com/file/d/1rCpZB6M4mrzCnN_mVhtRX50nmZy7W4N2/view?usp=sharing" 
                   target="_blank" 
                   rel="noopener noreferrer"
                 >
@@ -160,22 +172,8 @@ const HeroSection = () => {
               <div className="absolute -top-4 -right-4 px-4 py-2 rounded-lg bg-card border border-border shadow-lg animate-pulse-glow hover:scale-110 transition-transform duration-300">
                 <span className="text-primary font-mono text-sm">{'<Developer />'}</span>
               </div>
-              <div className="absolute -bottom-4 -left-4 px-4 py-2 rounded-lg bg-card border border-border shadow-lg hover:scale-110 transition-transform duration-300">
-                <span className="text-muted-foreground font-mono text-sm">console.log("Hello World")</span>
-              </div>
             </div>
           </div>
-        </div>
-
-        {/* Enhanced Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce hidden md:block">
-          <button
-            onClick={handleScrollToAbout}
-            className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110 group"
-          >
-            <span className="text-xs uppercase tracking-widest group-hover:tracking-wider transition-all duration-300">Scroll</span>
-            <ArrowDown className="w-4 h-4 group-hover:translate-y-1 transition-transform duration-300" />
-          </button>
         </div>
       </div>
     </section>

@@ -223,3 +223,119 @@
 .animate-pulse-glow {
   animation: pulse-glow 3s ease-in-out infinite;
 }
+
+/* Glassmorphism utilities */
+.glass {
+  background: hsl(220 18% 12% / 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid hsl(220 15% 25% / 0.5);
+}
+
+.glass-strong {
+  background: hsl(220 18% 10% / 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid hsl(195 85% 50% / 0.15);
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.reveal-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.reveal-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Typing cursor */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.typing-cursor {
+  display: inline-block;
+  width: 3px;
+  height: 1em;
+  background: hsl(195 85% 50%);
+  margin-left: 4px;
+  vertical-align: text-bottom;
+  animation: blink 1s step-end infinite;
+}
+
+/* Page loader */
+@keyframes loader-spin {
+  to { transform: rotate(360deg); }
+}
+
+.page-loader {
+  position: fixed;
+  inset: 0;
+  background: hsl(220 20% 8%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.page-loader.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Project filter buttons */
+.filter-btn {
+  @apply px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 border;
+  border-color: hsl(220 15% 25%);
+  color: hsl(215 15% 55%);
+}
+
+.filter-btn:hover {
+  border-color: hsl(195 85% 50% / 0.5);
+  color: hsl(195 85% 50%);
+}
+
+.filter-btn.active {
+  background: hsl(195 85% 50% / 0.15);
+  border-color: hsl(195 85% 50% / 0.6);
+  color: hsl(195 85% 50%);
+  box-shadow: 0 0 15px hsl(195 85% 50% / 0.2);
+}
+
+/* Card hover glow */
+.card-glow {
+  transition: all 0.3s ease;
+}
+
+.card-glow:hover {
+  box-shadow: 0 0 30px hsl(195 85% 50% / 0.15), 0 8px 32px hsl(220 20% 4% / 0.5);
+  border-color: hsl(195 85% 50% / 0.4) !important;
+  transform: translateY(-4px);
+}

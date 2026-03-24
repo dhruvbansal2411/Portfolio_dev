@@ -29,7 +29,7 @@ const AboutSection = () => {
       <div className="container-custom">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Left - Content */}
-          <div className="space-y-6">
+          <div className="space-y-6 reveal-left">
             <div className="space-y-2">
               <p className="text-primary font-medium tracking-wide uppercase text-sm">About Me</p>
               <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
@@ -59,11 +59,11 @@ const AboutSection = () => {
           </div>
 
           {/* Right - Highlights Grid */}
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid sm:grid-cols-2 gap-4 reveal-right">
             {highlights.map((item, index) => (
               <div
                 key={item.title}
-                className="group p-6 rounded-xl bg-card border border-border hover-lift cursor-default"
+                className="group p-6 rounded-xl bg-card border border-border card-glow cursor-default"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">

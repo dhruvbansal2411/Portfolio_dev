@@ -8,6 +8,9 @@ const navLinks = [
   { href: '#projects', label: 'Projects' },
   { href: '#skills', label: 'Skills' },
   { href: '#education', label: 'Education' },
+  { href: '#publications', label: 'Publications' },
+  { href: '#why-hire', label: 'Why Hire' },
+  { href: '#achievements', label: 'Achievements' },
   { href: '#contact', label: 'Contact' },
 ];
 
@@ -31,9 +34,9 @@ const Navigation = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
-          ? 'bg-background/95 backdrop-blur-md border-b border-border shadow-lg'
+          ? 'glass-strong border-b border-primary/10 shadow-[0_4px_30px_hsl(220_20%_4%/0.5)]'
           : 'bg-transparent'
       }`}
     >
@@ -75,7 +78,7 @@ const Navigation = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`md:hidden absolute top-full left-0 right-0 bg-background/98 backdrop-blur-md border-b border-border transition-all duration-300 ${
+        className={`md:hidden absolute top-full left-0 right-0 glass-strong border-b border-primary/10 transition-all duration-300 ${
           isMobileMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
         }`}
       >
