@@ -8,7 +8,6 @@ import SkillsSection from '@/components/SkillsSection';
 import EducationSection from '@/components/EducationSection';
 import PublicationsSection from '@/components/PublicationsSection';
 import WhyHireMe from '@/components/WhyHireMe';
-import AchievementsSection from '@/components/AchievementsSection';
 import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 import { useRevealOnScroll } from '@/hooks/useScrollReveal';
@@ -47,7 +46,6 @@ const Index = () => {
         <EducationSection />
         <PublicationsSection />
         <WhyHireMe />
-        <AchievementsSection />
         <ContactSection />
       </main>
       <Footer />

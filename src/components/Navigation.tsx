@@ -10,7 +10,6 @@ const navLinks = [
   { href: '#education', label: 'Education' },
   { href: '#publications', label: 'Publications' },
   { href: '#why-hire', label: 'Why Hire' },
-  { href: '#achievements', label: 'Achievements' },
   { href: '#contact', label: 'Contact' },
 ];
 
